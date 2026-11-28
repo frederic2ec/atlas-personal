@@ -15,8 +15,8 @@ Three investigators, one each from Claude, OpenAI and Gemini, work on the same q
 
 | File | Contents |
 |---|---|
-| [SKILL.md](skills-1.1.0/council/SKILL.md) | The procedure, step by step |
-| [references/records.md](skills-1.1.0/council/references/records.md) | The records layout, ID prefixes and example entries |
-| [references/briefs.md](skills-1.1.0/council/references/briefs.md) | Brief templates for investigators and council reviewers |
+| [SKILL.md](skills/council/SKILL.md) | The procedure, step by step |
+| [references/records.md](skills/council/references/records.md) | The records layout, ID prefixes and example entries |
+| [references/briefs.md](skills/council/references/briefs.md) | Brief templates for investigators and council reviewers |
 
 The procedure comes from a planning effort for an operating system project, where two lineages designed the roadmap and two council reviewers checked it between chunks.

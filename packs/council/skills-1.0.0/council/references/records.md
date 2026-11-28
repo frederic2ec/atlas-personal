@@ -12,7 +12,7 @@ Keep these files in an uncommitted `records/` folder. Exclude it through `.git/i
 | `chunks.md` | The work plan split into chunks, and each chunk's status | `K-` |
 | `log.md` | A dated journal of what happened | dated |
 | `agents/<lineage>/` | One work folder per model lineage. Only that lineage reads it. | |
-| `shared/` | Material the coordinator cleared for every lineage | |
+| `shared/` | Material the coordinator cleared for both lineages | |
 | `synthesis/` | The coordinator's merge per chunk | |
 | `council/` | Council reviews per chunk and lineage | |
 
@@ -29,5 +29,5 @@ Keep these files in an uncommitted `records/` folder. Exclude it through `.git/i
 ```markdown
 - **D-016** Council cadence: review at the end of a feature, after a scope document, between pieces of work, and on the final documents. (user, 2026-10-31)
 - ~~**D-009** 1.0 matches the reference's app compatibility.~~ Replaced by D-018. (user, 2026-10-31)
-- **E-012** All three delegate models are available: `gpt-6.2-sol`, `claude-opus-5-5`, `gemini-4-neon` (host catalog, 2026-11-28).
+- **E-012** Both delegate models are available: `gpt-6.1-sol`, `claude-opus-5-5` (host catalog, 2026-10-31).
 ```

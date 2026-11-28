@@ -5,7 +5,7 @@
   "resources": [
     {
       "kind": "skill",
-      "path": "skills/council"
+      "path": "skills-1.0.0/council"
     }
   ]
 }
