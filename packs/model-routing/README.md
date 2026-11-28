@@ -17,7 +17,8 @@ Rules name tiers (premium, flagship, workhorse, fast) and families, not model ID
 ## Why the table looks like this
 
 - **Opus is strong, but costly with tight limits.** It finishes and reviews work. Long feature work goes to Sol, the cost-efficient workhorse, when the host can reach both providers.
-- **Two final reviews come from different families.** The point is independence: a reviewer from the family that wrote the code is more likely to share its assumptions.
+- **Three final reviews come from three families: Claude, OpenAI and Gemini.** The point is independence. A reviewer from the family that wrote the code is more likely to share its assumptions, and a third family catches what the other two share.
+- **Gemini Neon writes user-facing copy.** The coordinator still checks every technical claim against the code.
 - **Haiku never does technical work, even through a host's built-in helper agents.** Some hosts route helpers to Haiku by default, so the rule names that route explicitly.
 - **Premium models only on request.** They cost much more than the workhorse for most tasks.
 

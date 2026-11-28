@@ -16,11 +16,11 @@
       "selection": "dcc8fe0946771eb1dd71432932d418214b648d2da7e02c2b116f48b9c398feb4"
     },
     "council": {
-      "source": "catalog:.atlas/packs:council/skills/council",
-      "revision": "1.0.0",
-      "sha256": "892a00305cc7e18fd3b1b14bc4c5ad4523e2e0dec4e60c71f44b6fea2f1aebb0",
-      "cache": "e0b5f3f8e0d333dc871a51c0772281890ca5c64385d05c21d8160d7d735f843a",
-      "selection": "69a3a60a658fadf2e5821a6e73f892ffca658aaa3d22c7b895157b1218c947e1"
+      "source": "catalog:.atlas/packs:council/skills-1.1.0/council",
+      "revision": "1.1.0",
+      "sha256": "125b83bab5892446f2f8c0920c56d2bb6694c529321e335785e86ab7c958b584",
+      "cache": "da00e1491cbd7068de4b7c81e49b8cda9322895c2858fadc7430a9345638831e",
+      "selection": "49f37a45a95d000e24fef863cf8203f992014323a12e57709fd0b1e6f0eaf821"
     },
     "deploy-to-vercel": {
       "source": "github:https://github.com/vercel-labs/agent-skills:skills/deploy-to-vercel",
