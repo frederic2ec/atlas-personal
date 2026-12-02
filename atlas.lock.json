@@ -2,8 +2,8 @@
   "schema": 1,
   "packs": {
     "personal/model-routing": {
-      "version": "1.1.0",
-      "sha256": "b30e53bb284a897770a4e1bd05a4dce5c32d0a45024b96b1bdb9d8b37af8d577",
+      "version": "1.2.0",
+      "sha256": "28a3d3c0b67f1e8da171bcdae2c9f2b2b94d6f6abf71666530fa76e5805ad359",
       "source": "path:.atlas/packs"
     },
     "personal/personal-workflow": {
