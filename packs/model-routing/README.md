@@ -17,8 +17,9 @@ Rules name tiers (premium, flagship, workhorse, fast) and families, not model ID
 ## Why the table looks like this
 
 - **Opus is strong, but costly with tight limits.** It finishes and reviews work. Long feature work goes to Sol, the cost-efficient workhorse, when the host can reach both providers.
-- **Three final reviews come from three families: Claude, OpenAI and Gemini.** The point is independence. A reviewer from the family that wrote the code is more likely to share its assumptions, and a third family catches what the other two share.
+- **Three final reviews come from three families: Claude, OpenAI and Gemini.** The point is independence. A reviewer from the family that wrote the code is more likely to share its assumptions, and a third family catches what the other two share. When Sol or Neon wrote the change, its own family sits out, so two families review.
 - **Gemini Neon writes user-facing copy.** The coordinator still checks every technical claim against the code.
+- **Neon takes the fast tier and is the second workhorse.** In a blind trial on 12 Atlas PRs, six each, Neon's first drafts had fewer bugs (4 against Sol's 6). Sol needed fewer fix rounds (10 against 15) and added fewer bugs while fixing (3 against 5). Sol stays the default workhorse, and Neon takes over when Sol is rate-limited or a batch splits in two.
 - **Haiku never does technical work, even through a host's built-in helper agents.** Some hosts route helpers to Haiku by default, so the rule names that route explicitly.
 - **Premium models only on request.** They cost much more than the workhorse for most tasks.
 
