@@ -7,8 +7,8 @@
       "source": "path:.atlas/packs"
     },
     "personal/personal-workflow": {
-      "version": "1.0.0",
-      "sha256": "2d5aa0c86c8d20fa223780b9b7c5cf6b764a2771f5a2d4686c14beb3faf74e71",
+      "version": "1.1.0",
+      "sha256": "65a0b91d1cb738f2fe2864722b77afae262fec8ca74aeab0df24b9b02ef0f288",
       "source": "path:.atlas/packs"
     }
   }
