@@ -7,8 +7,10 @@ Always-loaded rules for how agents work with me, in any project. Each rule came 
 | Rule | Why it exists |
 |---|---|
 | Put decisions and drafts in the conversation, not in files I must open | I asked agents to go over decisions with me directly, so I can answer without switching to another file. |
-| End each message with every open question in full, with options and a recommendation | Questions asked mid-conversation, or while a background agent ran, were invisible unless I scrolled back. A pointer such as "still open from earlier" is effectively no question. |
-| Read back an interpretation before acting on it | An agent once recorded "1.0 follows the reference project's scope" as literal feature parity. I meant something much smaller. Confirming first is cheaper than undoing a plan. |
+| End a waiting message with every open question in full, with options and a recommendation | Questions asked mid-conversation, or while a background agent ran, were invisible unless I scrolled back. A pointer such as "still open from earlier" is effectively no question. |
+| Restate an earlier question only when it blocks work or changed | During one long review loop, the same open question came back in about fifteen status updates in a row and buried the new information. |
+| Read back an interpretation only when the readings lead to hard-to-undo actions | An agent once recorded "1.0 follows the reference project's scope" as literal feature parity. I meant something much smaller. Confirming that kind of reading is cheaper than undoing a plan, but confirming every small reading adds a round trip for nothing. |
+| Decide calls that a rule or an earlier decision settles, and ask when uncertain | Most questions in one review loop already had an answer in a standing rule or an earlier decision of mine. Asking them only added waiting. A real uncertainty or a close call still needs me. |
 | Do not re-ask settled decisions, and do not keep listing deferred items | Settled decisions kept coming back in status reports and "what next" menus. "For now" means raise it again only when its conditions change. |
 | Keep an approved decision visible until it is merged and verified | An approved decision was once lost between sessions. |
 | Research the reference before asking a scope question | A question that comes with the reference project's answer and citations takes one reply, not three. |
