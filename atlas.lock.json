@@ -1,6 +1,11 @@
 {
   "schema": 1,
   "packs": {
+    "agent-workflow": {
+      "version": "1.0.0",
+      "sha256": "c7a84ac7a8a7a6d1d6d212ced8276b9224b88090d993745093d6ec8cdc1549d2",
+      "source": "atlas"
+    },
     "personal/model-routing": {
       "version": "1.2.0",
       "sha256": "28a3d3c0b67f1e8da171bcdae2c9f2b2b94d6f6abf71666530fa76e5805ad359",
